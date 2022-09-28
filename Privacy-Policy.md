@@ -13,6 +13,8 @@ The bot requires your Discord User ID in order to connect Warnings to your User 
 ### Birthday Functions
 The bot requires your Discord ID, and Birthdate (DD/MM) for usage in Birthday function which announces a users birthday to Servers that have Enable Birthday Commands & the user is in.
 
+The bot requires your Throne URL, in order to include your Throne in the Birthday Announcement
+
 ## Support
 This is what we will do with the data collected through the support section of Ramie bot
 
