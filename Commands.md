@@ -22,7 +22,7 @@ Deletes a specified number of messages in the channel
 `/user warn {USER} {WARNING MESSAGE}`
 
 ### Warnings
-'/user warnings {USER}`
+`/user warnings {USER}`
 
 ### Timeout
 `/user timeout {USER} {TIME_IN_MINUTES} {REASON}`
