@@ -9,7 +9,7 @@ Required Permissions to use: `manage channels`.
 
 ### Nuke
 `/chan nuke`
-Deletes _**ALL**_ messages in a channel returning it to it's formerly empty and presumably pure state
+Deletes **ALL** messages in a channel returning it to it's formerly empty and presumably pure state
 
 ### Purge
 `/chan purge {TYPE_NUMBER_HERE}`
