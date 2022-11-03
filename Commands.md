@@ -41,7 +41,8 @@ Deletes a specified number of messages in the channel
 
 #### Example:
 ![image](https://user-images.githubusercontent.com/108494969/199822004-8400cad6-b564-4a2a-90da-660926da1880.png)
-#### Result:
 
+#### Result:
+![image](https://user-images.githubusercontent.com/108494969/199826613-7a4e5190-5103-4528-8812-c293d4f741d3.png)
 
 ## Reaction Roles Commands
