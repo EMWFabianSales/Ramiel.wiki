@@ -39,4 +39,9 @@ Deletes a specified number of messages in the channel
 ### Fakeout
 `/user fakeout {USER} {FAKEOUT_TITLE} {FAKEOUT_MESSAGE}`
 
+Example:
+![image](https://user-images.githubusercontent.com/108494969/199822004-8400cad6-b564-4a2a-90da-660926da1880.png)
+Result:
+
+
 ## Reaction Roles Commands
